@@ -28,7 +28,7 @@ Verified 2026-12-08. H = [lab handout](https://moodle.kinneret.ac.il/pluginfile.
 | 22 | H Wrap-up | submission/01_loading.png, 02_post_list.png, 03_created_post.png | Three actual simulator screenshots visually inspected; first real response held briefly for spinner capture |
 | 23 | H Wrap-up | submission/Lab2_APIs.txt | Exactly two sentences disclose generated work and actual fixes |
 | 24 | H Wrap-up | docs/STUDY_NOTES.md | All six questions answered as AI-assisted study material for student review |
-| 25 | M form | Four submission files | About 1.3 MB total, below 20 files / 750 MB; Moodle upload pending because Safari repeatedly changed pages during interaction |
+| 25 | M form | Four submission files | About 1.3 MB total, below 20 files / 750 MB; Moodle confirmed all four filenames and submitted-for-grading status |
 | 26 | H optional challenge | Not implemented | Explicitly optional; no AI provider/key needed for core lab |
 
 ## Checks
@@ -47,4 +47,4 @@ Code review checked endpoint/payload consistency, nullable model ID, future cach
 
 `flutter build web` also passed (including the Wasm dry run). Web compilation was verified; interactive live flows were exercised on iOS.
 
-The normal `lib/main.dart` app was also built and launched successfully on the iPhone 18 Pro simulator with `flutter run --no-resident`. The public GitHub repository is published and its branch head was checked against the local commit. Working tree was clean before this documentation update. No Moodle upload or final submission has been confirmed yet; browser interaction is waiting for the user to leave Safari available.
+The normal `lib/main.dart` app was also built and launched successfully on the iPhone 18 Pro simulator with `flutter run --no-resident`. The public GitHub repository is published and its branch head was checked against the local commit. Working tree was clean before this documentation update. Moodle confirmed “הוגש למתן ציון” (submitted for grading) on 8 December 2026 at 17:11 local time and listed all four files.
