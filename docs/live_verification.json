@@ -1,0 +1,30 @@
+{
+  "live_requests": [
+    {
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/postsXYZ",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "status": 200
+    }
+  ],
+  "notes": "Loading screenshot holds the first real response until capture. Offline failure is injected; GET, POST, invalid URL and recovery use real network."
+}

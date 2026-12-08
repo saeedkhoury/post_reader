@@ -1,0 +1,16 @@
+Lab2_APIs — Post Reader
+Saeed Khoury
+
+Git repository:
+https://github.com/saeedkhoury/post_reader
+
+Required screenshots:
+01_loading.png — loading spinner while awaiting a real API response.
+02_post_list.png — posts returned by GET https://jsonplaceholder.typicode.com/posts.
+03_created_post.png — Created post #101 after a real POST to the assigned endpoint.
+
+AI assistance disclosure (two sentences):
+An AI assistant generated the Post model, HTTP service, Flutter screen, tests and documentation from the lab handout.
+Verification exposed the Future-returning setState callback in the refresh pattern, which was corrected to a block callback, and error handling, a POST timeout and duplicate-send prevention were added with the assistant's help.
+
+The optional Ask AI challenge is not included.
