@@ -24,11 +24,11 @@ Verified 2026-12-08. H = [lab handout](https://moodle.kinneret.ac.il/pluginfile.
 | 18 | H Part 5 | Require 201, parse returned Post, show error snackbar | Service/widget tests passed; live HTTP 201 recorded |
 | 19 | H Part 5 | Send FAB with exact sample payload | Live Created post #101; submission/03_created_post.png inspected |
 | 20 | H Part 5 note | Created post is not appended locally | Widget test verifies unchanged list; README explains simulated persistence |
-| 21 | H Wrap-up | Public repository link in submission/Lab2_APIs.txt | Remote publication verified separately after commit |
+| 21 | H Wrap-up | Public repository link in submission/Lab2_APIs.txt | Public GitHub remote verified; main matches local commit |
 | 22 | H Wrap-up | submission/01_loading.png, 02_post_list.png, 03_created_post.png | Three actual simulator screenshots visually inspected; first real response held briefly for spinner capture |
 | 23 | H Wrap-up | submission/Lab2_APIs.txt | Exactly two sentences disclose generated work and actual fixes |
 | 24 | H Wrap-up | docs/STUDY_NOTES.md | All six questions answered as AI-assisted study material for student review |
-| 25 | M form | Four submission files | About 1.3 MB total, below 20 files / 750 MB; Moodle receipt recorded after upload |
+| 25 | M form | Four submission files | About 1.3 MB total, below 20 files / 750 MB; Moodle upload pending because Safari repeatedly changed pages during interaction |
 | 26 | H optional challenge | Not implemented | Explicitly optional; no AI provider/key needed for core lab |
 
 ## Checks
@@ -46,3 +46,5 @@ Initial failures were corrected: refresh setState returned a Future (fixed with 
 Code review checked endpoint/payload consistency, nullable model ID, future caching, explicit error propagation, mounted checks after await, duplicate POST protection, HTTP client ownership and cleanup, and absence of credentials in submitted files. No archive is required by either source, so the four required artifacts are supplied directly.
 
 `flutter build web` also passed (including the Wasm dry run). Web compilation was verified; interactive live flows were exercised on iOS.
+
+The normal `lib/main.dart` app was also built and launched successfully on the iPhone 18 Pro simulator with `flutter run --no-resident`. The public GitHub repository is published and its branch head was checked against the local commit. Working tree was clean before this documentation update. No Moodle upload or final submission has been confirmed yet; browser interaction is waiting for the user to leave Safari available.
