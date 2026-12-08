@@ -44,3 +44,5 @@ Verified 2026-12-08. H = [lab handout](https://moodle.kinneret.ac.il/pluginfile.
 Initial failures were corrected: refresh setState returned a Future (fixed with a block callback), and integration-test lint required braces (fixed). Xcode automatically retried a concurrent-build lock and then built successfully. No remaining test failures.
 
 Code review checked endpoint/payload consistency, nullable model ID, future caching, explicit error propagation, mounted checks after await, duplicate POST protection, HTTP client ownership and cleanup, and absence of credentials in submitted files. No archive is required by either source, so the four required artifacts are supplied directly.
+
+`flutter build web` also passed (including the Wasm dry run). Web compilation was verified; interactive live flows were exercised on iOS.
